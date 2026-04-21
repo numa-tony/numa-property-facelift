@@ -132,8 +132,8 @@ export default function NeighborhoodScrollSection() {
       <div ref={stickyRef} className={styles.sticky}>
         {/* Headline — fades as images rise */}
         <p ref={textRef} className={styles.headline}>
-          Where the skyline meets the city&apos;s creative streak, Numa Rotterdam
-          Coolsingel gives you front-row access to its iconic boulevard.
+          Coolsingel is the wide-open heart of a city that never stops moving,
+          where Rotterdam&apos;s past and future collide.
         </p>
 
         {/* Image columns */}
