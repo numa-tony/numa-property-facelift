@@ -155,34 +155,66 @@ export default function HeroV3() {
         {/* Headline */}
         <div ref={headlineRef} className={`${styles.endContent} ${styles.headline}`}>
           <p className={styles.headlineText}>
-            Where the skyline meets the city&apos;s creative streak, Numa Rotterdam
-            Coolsingel gives you front-row access to its iconic boulevard.
+            Where the skyline meets the city&apos;s creative streak, with front-row access to Rotterdam.
           </p>
         </div>
 
         {/* Quick Info */}
         <div ref={quickInfoRef} className={`${styles.endContent} ${styles.quickInfo}`}>
-        <span className={styles.quickInfoLabel}>Quick info</span>
+        <span className={styles.quickInfoLabel}>Key info</span>
         <div className={styles.infoList}>
           <div className={styles.infoRow}>
+            {/* Coworking / laptop-desk icon */}
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M17 12H7M7 12L10 9M7 12L10 15M3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12Z" stroke="#191919" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M4 6C4 4.89543 4.89543 4 6 4H18C19.1046 4 20 4.89543 20 6V14C20 15.1046 19.1046 16 18 16H6C4.89543 16 4 15.1046 4 14V6Z" stroke="#191919" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M2 19H22M9 16L8 19M15 16L16 19" stroke="#191919" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
-            <span className={styles.infoText}>4 min walk from Römergasse bus stop</span>
+            <span className={styles.infoText}>Coworking</span>
           </div>
           <hr className={styles.infoDivider} />
           <div className={styles.infoRow}>
+            {/* Laundry / washing machine icon */}
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#191919"/>
+              <rect x="3" y="2" width="18" height="20" rx="2" stroke="#191919" strokeWidth="1.5"/>
+              <circle cx="12" cy="13" r="4" stroke="#191919" strokeWidth="1.5"/>
+              <circle cx="7" cy="6" r="1" fill="#191919"/>
+              <circle cx="10" cy="6" r="1" fill="#191919"/>
             </svg>
-            <span className={styles.infoText}>23 min walk from Mozart&apos;s Birthplace</span>
+            <span className={styles.infoText}>Laundry room</span>
           </div>
           <hr className={styles.infoDivider} />
           <div className={styles.infoRow}>
+            {/* Pet-friendly / paw icon */}
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M22 13H20V7H22V5H2V7H4V13H2V15H11V22H13V15H22V13ZM6 13V7H18V13H6Z" fill="#191919"/>
+              <ellipse cx="5.5" cy="10" rx="2" ry="3" stroke="#191919" strokeWidth="1.5"/>
+              <ellipse cx="18.5" cy="10" rx="2" ry="3" stroke="#191919" strokeWidth="1.5"/>
+              <ellipse cx="9" cy="7" rx="2" ry="3" stroke="#191919" strokeWidth="1.5"/>
+              <ellipse cx="15" cy="7" rx="2" ry="3" stroke="#191919" strokeWidth="1.5"/>
+              <path d="M12 13C9.5 13 7 15 7 17.5C7 19.5 9 21 12 21C15 21 17 19.5 17 17.5C17 15 14.5 13 12 13Z" stroke="#191919" strokeWidth="1.5"/>
             </svg>
-            <span className={styles.infoText}>23 min walk from Luxe Museum</span>
+            <span className={styles.infoText}>Pet-friendly</span>
+          </div>
+          <hr className={styles.infoDivider} />
+          <div className={styles.infoRow}>
+            {/* Metro / subway icon */}
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="5" y="2" width="14" height="14" rx="3" stroke="#191919" strokeWidth="1.5"/>
+              <circle cx="8.5" cy="12" r="1.5" fill="#191919"/>
+              <circle cx="15.5" cy="12" r="1.5" fill="#191919"/>
+              <path d="M8 5H16M8 8H16" stroke="#191919" strokeWidth="1.5" strokeLinecap="round"/>
+              <path d="M9 16L7 20M15 16L17 20" stroke="#191919" strokeWidth="1.5" strokeLinecap="round"/>
+            </svg>
+            <span className={styles.infoText}>Metro station Beurs — 1 min walk</span>
+          </div>
+          <hr className={styles.infoDivider} />
+          <div className={styles.infoRow}>
+            {/* Waterfront / waves icon */}
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2 12C3.5 10 5.5 10 7 12C8.5 14 10.5 14 12 12C13.5 10 15.5 10 17 12C18.5 14 20.5 14 22 12" stroke="#191919" strokeWidth="1.5" strokeLinecap="round"/>
+              <path d="M2 17C3.5 15 5.5 15 7 17C8.5 19 10.5 19 12 17C13.5 15 15.5 15 17 17C18.5 19 20.5 19 22 17" stroke="#191919" strokeWidth="1.5" strokeLinecap="round"/>
+              <path d="M8 7C8 5.89543 8.89543 5 10 5H14C15.1046 5 16 5.89543 16 7V8H8V7Z" stroke="#191919" strokeWidth="1.5"/>
+            </svg>
+            <span className={styles.infoText}>Waterfront — 5 mins walk</span>
           </div>
         </div>
         </div>{/* end quickInfo */}
@@ -249,7 +281,7 @@ export default function HeroV3() {
 
         {/* Bottom-left hero content */}
         <div className={styles.heroContent}>
-          <div className={styles.badge}>New property</div>
+          <div className={styles.badge}>Newly opened</div>
 
           <h1 className={styles.heroName}>Numa Rotterdam Coolsingel</h1>
 
@@ -270,13 +302,13 @@ export default function HeroV3() {
                   <path d="M9.4125 9.4125C9.80417 9.02083 10 8.55 10 8C10 7.45 9.80417 6.97917 9.4125 6.5875C9.02083 6.19583 8.55 6 8 6C7.45 6 6.97917 6.19583 6.5875 6.5875C6.19583 6.97917 6 7.45 6 8C6 8.55 6.19583 9.02083 6.5875 9.4125C6.97917 9.80417 7.45 10 8 10C8.55 10 9.02083 9.80417 9.4125 9.4125ZM8 20C5.31667 17.7167 3.3125 15.5958 1.9875 13.6375C0.6625 11.6792 0 9.86667 0 8.2C0 5.7 0.804167 3.70833 2.4125 2.225C4.02083 0.741667 5.88333 0 8 0C10.1167 0 11.9792 0.741667 13.5875 2.225C15.1958 3.70833 16 5.7 16 8.2C16 9.86667 15.3375 11.6792 14.0125 13.6375C12.6875 15.5958 10.6833 17.7167 8 20Z" fill="#FFC9D2"/>
                 </g>
               </svg>
-              <span className={`${styles.metaText} ${styles.metaTextBold}`}>Alte Schönhauser Str. 2</span>
+              <span className={`${styles.metaText} ${styles.metaTextBold}`}>Coolsingel 137, 3012 AG Rotterdam, Netherlands</span>
             </div>
           </div>
 
           <div className={styles.ctaRow}>
             <button className={styles.btnPrimary}>Check availability</button>
-            <button className={styles.btnSecondary}>View images</button>
+            <button className={styles.btnSecondary}>View photos</button>
           </div>
         </div>
 

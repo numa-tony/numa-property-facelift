@@ -19,6 +19,13 @@ const NAV_ITEMS = [
 export default function StickyHeader() {
   const headerRef = useRef<HTMLElement>(null);
   const [activeSection, setActiveSection] = useState("hero");
+  const [searchFilled, setSearchFilled] = useState(false);
+
+  useEffect(() => {
+    const handler = (e: Event) => setSearchFilled((e as CustomEvent).detail.filled);
+    window.addEventListener("search-state-changed", handler);
+    return () => window.removeEventListener("search-state-changed", handler);
+  }, []);
 
   useEffect(() => {
     const header = headerRef.current;
@@ -154,7 +161,9 @@ export default function StickyHeader() {
             </button>
           ))}
         </nav>
-        <button className={styles.checkBtn} onClick={handleCheckAvailability}>Check availability</button>
+        <button className={styles.checkBtn} onClick={handleCheckAvailability}>
+          {searchFilled ? "Book now" : "Check availability"}
+        </button>
       </div>
     </header>
   );
