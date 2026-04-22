@@ -139,7 +139,7 @@ export default function HeroV3() {
         {/* Mobile-only: compact 4-photo collage */}
         <div className={styles.mobileCollage}>
           <div className={styles.collagePhoto} style={{ top: 0, left: 0, width: '50%', height: '46.4%' }}>
-            <Image src="/social/collage-1.jpg" alt="Numa Rotterdam room" fill style={{ objectFit: "cover" }} />
+            <Image src="/hero-v3-photo-mobile-a.jpg" alt="Numa Rotterdam room" fill style={{ objectFit: "cover" }} />
           </div>
           <div className={styles.collagePhoto} style={{ top: '50.9%', left: '11.6%', width: '45.5%', height: '49.1%' }}>
             <Image src="/hero-v3-photo-b.png" alt="Rotterdam Coolsingel" fill style={{ objectFit: "cover" }} />
