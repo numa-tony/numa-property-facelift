@@ -17,12 +17,6 @@ const FEATURES = [
     description:
       "You can store your luggage free of charge before check-in and after check-out. Your Door PIN gives you building access during these hours. Lockers are first come, first served and emptied nightly at 8:00 pm.",
   },
-  {
-    name: "Rooftop pool",
-    image: "/spotlight/rooftop-pool.png",
-    description:
-      "Take a quiet break above the city and cool off whenever you need a reset, with a rooftop pool that gives you space to unwind at your own pace.",
-  },
 ];
 
 // Stacking offsets derived from Figma:
