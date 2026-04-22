@@ -12,10 +12,10 @@ const FEATURES = [
       "Make yourself at home in the free coworking space, open 24/7. Grab a tea or coffee and settle into a flexible workspace for remote work, meetings, or creative thinking.",
   },
   {
-    name: "Co-working space",
-    image: "/spotlight/coworking-space.png",
+    name: "Luggage storage",
+    image: "/spotlight/luggage-storage.jpg",
     description:
-      "Take a quiet break above the city and cool off whenever you need a reset, with a rooftop pool that gives you space to unwind at your own pace.",
+      "You can store your luggage free of charge before check-in and after check-out. Your Door PIN gives you building access during these hours. Lockers are first come, first served and emptied nightly at 8:00 pm.",
   },
   {
     name: "Rooftop pool",
