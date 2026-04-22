@@ -6,10 +6,10 @@ import styles from "./VariationB.module.css";
 
 const FEATURES = [
   {
-    name: "Fitness center",
-    image: "/spotlight/fitness-center.png",
+    name: "Coworking",
+    image: "/spotlight/coworking.jpg",
     description:
-      "Take a quiet break above the city and cool off whenever you need a reset, with a rooftop pool that gives you space to unwind at your own pace.",
+      "Make yourself at home in the free coworking space, open 24/7. Grab a tea or coffee and settle into a flexible workspace for remote work, meetings, or creative thinking.",
   },
   {
     name: "Co-working space",
