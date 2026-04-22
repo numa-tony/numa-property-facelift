@@ -133,7 +133,7 @@ export default function HeroV3() {
           <Image src="/hero-v3-photo-c.png" alt="Numa property lounge" fill style={{ objectFit: "cover" }} />
         </div>
         <div ref={photoDRef} className={`${styles.endPhoto} ${styles.photoD}`}>
-          <Image src="/social/collage-3.jpg" alt="Numa property guests" fill style={{ objectFit: "cover" }} />
+          <Image src="/hero-v3-photo-d.jpg" alt="Numa property room" fill style={{ objectFit: "cover" }} />
         </div>
 
         {/* Mobile-only: compact 4-photo collage */}
